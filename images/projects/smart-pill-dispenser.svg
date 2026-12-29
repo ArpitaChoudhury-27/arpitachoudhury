@@ -77,7 +77,7 @@
     <rect x="48" y="16" width="48" height="6" rx="3" fill="#141517"/>
 
     <text x="22" y="48" fill="#436A08" font-family="monospace" font-size="9" font-weight="700">COMPANION APP</text>
-    <text x="22" y="68" fill="#141517" font-family="sans-serif" font-size="14" font-weight="800">Daily Schedule</text>
+    <text x="22" y="68" fill="#141517" font-family="sans-serif" font-size="12" font-weight="800">Daily Schedule</text>
 
     <!-- Schedule Cards -->
     <rect x="18" y="84" width="108" height="44" rx="10" fill="#F2F9E1" stroke="#A3D628"/>
