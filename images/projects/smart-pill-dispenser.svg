@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="studioBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F7F5"/>
+      <stop offset="100%" stop-color="#E7EFE0"/>
+    </linearGradient>
+    <linearGradient id="unitBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E9ECE6"/>
+    </linearGradient>
+    <linearGradient id="screenBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#141517"/>
+      <stop offset="100%" stop-color="#1E2228"/>
+    </linearGradient>
+    <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="rgba(20,21,23,0.08)"/>
+    </pattern>
+  </defs>
+
+  <!-- Clean light engineering studio canvas -->
+  <rect width="800" height="450" fill="url(#studioBg)"/>
+  <rect width="800" height="450" fill="url(#dotGrid)"/>
+
+  <!-- Floor shadows -->
+  <ellipse cx="320" cy="378" rx="190" ry="18" fill="#141517" opacity="0.1"/>
+  <ellipse cx="622" cy="376" rx="82" ry="12" fill="#141517" opacity="0.1"/>
+
+  <!-- Main Smart Dispenser Enclosure -->
+  <g transform="translate(120, 74)">
+    <!-- Rotating Multi-Compartment Carousel Dome -->
+    <ellipse cx="200" cy="96" rx="158" ry="52" fill="#141517" opacity="0.12"/>
+    <path d="M52 126 C52 54 118 28 200 28 C282 28 348 54 348 126 Z" fill="rgba(255,255,255,0.68)" stroke="#141517" stroke-width="2"/>
+    <!-- 7 Compartment Divider Arcs + Pastel Capsules -->
+    <ellipse cx="200" cy="108" rx="126" ry="34" fill="#F2F9E1" stroke="#A3D628" stroke-width="1.5"/>
+    <line x1="200" y1="74" x2="200" y2="142" stroke="rgba(20,21,23,0.22)" stroke-width="1.5"/>
+    <line x1="120" y1="84" x2="280" y2="132" stroke="rgba(20,21,23,0.22)" stroke-width="1.5"/>
+    <line x1="280" y1="84" x2="120" y2="132" stroke="rgba(20,21,23,0.22)" stroke-width="1.5"/>
+    <!-- Stylized capsules -->
+    <rect x="136" y="102" width="22" height="10" rx="5" fill="#A3D628" stroke="#141517" stroke-width="1"/>
+    <rect x="172" y="88" width="20" height="9" rx="4.5" fill="#3B82F6" stroke="#141517" stroke-width="1"/>
+    <rect x="218" y="88" width="22" height="9" rx="4.5" fill="#F97316" stroke="#141517" stroke-width="1"/>
+    <rect x="248" y="106" width="20" height="10" rx="5" fill="#141517"/>
+    <rect x="190" y="122" width="22" height="9" rx="4.5" fill="#A3D628" stroke="#141517" stroke-width="1"/>
+    <!-- Center hub -->
+    <circle cx="200" cy="108" r="14" fill="#141517"/>
+    <circle cx="200" cy="108" r="5" fill="#A3D628"/>
+
+    <!-- Main Body Base -->
+    <rect x="38" y="124" width="324" height="176" rx="28" fill="url(#unitBody)" stroke="#141517" stroke-width="2.5"/>
+    <!-- Dark front fascia -->
+    <rect x="74" y="150" width="252" height="82" rx="14" fill="url(#screenBg)"/>
+    <!-- OLED Display Readout -->
+    <text x="96" y="176" fill="#A3D628" font-family="monospace" font-size="11" font-weight="700" letter-spacing="1.2">ESP32 • SCHEDULED</text>
+    <text x="96" y="206" fill="#FFFFFF" font-family="monospace" font-size="25" font-weight="700">08:00 AM</text>
+    <circle cx="298" cy="174" r="6" fill="#A3D628"/>
+    <text x="298" y="206" text-anchor="end" fill="rgba(255,255,255,0.65)" font-family="monospace" font-size="11">DOSE READY</text>
+
+    <!-- Dispensing Chute -->
+    <rect x="148" y="246" width="104" height="36" rx="10" fill="#141517"/>
+    <rect x="164" y="256" width="72" height="6" rx="3" fill="#A3D628" opacity="0.85"/>
+    <text x="200" y="275" text-anchor="middle" fill="rgba(255,255,255,0.55)" font-family="monospace" font-size="8.5">DISPENSE TRAY</text>
+
+    <!-- Side label chip -->
+    <rect x="52" y="176" width="12" height="28" rx="4" fill="#A3D628"/>
+  </g>
+
+  <!-- Wireless Signal Arc to Companion Phone -->
+  <g fill="none" stroke="#65A30D" stroke-linecap="round" stroke-width="2">
+    <path d="M484 188 Q514 166 544 188"/>
+    <path d="M494 198 Q514 182 534 198" opacity="0.7"/>
+  </g>
+
+  <!-- Companion Smartphone Reminder UI -->
+  <g transform="translate(550, 108)">
+    <rect width="144" height="264" rx="22" fill="#141517" stroke="#2D323A" stroke-width="2"/>
+    <rect x="8" y="10" width="128" height="244" rx="16" fill="#FFFFFF"/>
+    <rect x="48" y="16" width="48" height="6" rx="3" fill="#141517"/>
+
+    <text x="22" y="48" fill="#436A08" font-family="monospace" font-size="9" font-weight="700">COMPANION APP</text>
+    <text x="22" y="68" fill="#141517" font-family="sans-serif" font-size="14" font-weight="800">Daily Schedule</text>
+
+    <!-- Schedule Cards -->
+    <rect x="18" y="84" width="108" height="44" rx="10" fill="#F2F9E1" stroke="#A3D628"/>
+    <circle cx="32" cy="106" r="6" fill="#A3D628"/>
+    <text x="46" y="102" fill="#141517" font-family="sans-serif" font-size="10.5" font-weight="700">Morning Dose</text>
+    <text x="46" y="116" fill="#436A08" font-family="monospace" font-size="9">08:00 AM • OK</text>
+
+    <rect x="18" y="138" width="108" height="44" rx="10" fill="#F6F7F5" stroke="#E2E5DE"/>
+    <circle cx="32" cy="160" r="6" fill="#CBD5E1"/>
+    <text x="46" y="156" fill="#141517" font-family="sans-serif" font-size="10.5" font-weight="700">Afternoon</text>
+    <text x="46" y="170" fill="#525866" font-family="monospace" font-size="9">02:00 PM</text>
+
+    <rect x="18" y="192" width="108" height="44" rx="10" fill="#141517"/>
+    <text x="72" y="212" text-anchor="middle" fill="#A3D628" font-family="monospace" font-size="8.5" font-weight="700">IOT ALERTS ON</text>
+    <text x="72" y="226" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="9">Missed-Dose Push</text>
+  </g>
+</svg>

@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <radialGradient id="rfGlow" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#A3D628" stop-opacity="0.24"/>
+      <stop offset="65%" stop-color="#A3D628" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#141517" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101214"/>
+      <stop offset="100%" stop-color="#191C20"/>
+    </linearGradient>
+    <linearGradient id="carBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2B3038"/>
+      <stop offset="100%" stop-color="#1A1D22"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(163,214,40,0.06)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="450" fill="url(#bgGrad)"/>
+  <rect width="800" height="450" fill="url(#grid)"/>
+  <ellipse cx="400" cy="180" rx="280" ry="140" fill="url(#rfGlow)"/>
+
+  <!-- Road horizon & lane lines -->
+  <line x1="0" y1="246" x2="800" y2="246" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+  <line x1="40" y1="274" x2="760" y2="274" stroke="rgba(163,214,40,0.22)" stroke-width="1.5" stroke-dasharray="18 14"/>
+
+  <!-- V2V Wireless Wave Arcs between Vehicles -->
+  <g fill="none" stroke="#A3D628" stroke-linecap="round">
+    <path d="M332 146 Q400 84 468 146" stroke-width="2.5" opacity="0.95"/>
+    <path d="M352 158 Q400 112 448 158" stroke-width="2" opacity="0.7"/>
+    <path d="M372 170 Q400 140 428 170" stroke-width="1.75" opacity="0.48"/>
+  </g>
+
+  <!-- Center V2V Alert Badge -->
+  <g transform="translate(332, 68)">
+    <rect width="136" height="28" rx="14" fill="#141517" stroke="#A3D628" stroke-width="1.5"/>
+    <circle cx="16" cy="14" r="4" fill="#A3D628"/>
+    <text x="28" y="18" fill="#A3D628" font-family="monospace" font-size="11" font-weight="700" letter-spacing="1.2">V2V HAZARD LINK</text>
+  </g>
+
+  <!-- Left Vehicle (Lead) -->
+  <g transform="translate(88, 166)">
+    <ellipse cx="110" cy="80" rx="108" ry="8" fill="#000" opacity="0.45"/>
+    <path d="M16 62 L24 38 Q34 28 62 24 L98 4 Q118 0 156 4 L190 24 Q212 30 216 48 L216 64 Q216 70 206 70 L24 70 Q16 70 16 62 Z" fill="url(#carBody)" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+    <!-- Windows -->
+    <path d="M74 26 L102 10 L146 10 L174 26 Z" fill="#0E1114" stroke="rgba(163,214,40,0.45)" stroke-width="1"/>
+    <!-- Headlight / taillight -->
+    <rect x="206" y="42" width="10" height="7" rx="3" fill="#A3D628"/>
+    <rect x="18" y="42" width="8" height="7" rx="2" fill="#EF4444" opacity="0.85"/>
+    <!-- Wheels -->
+    <circle cx="62" cy="70" r="16" fill="#0D0F12" stroke="rgba(255,255,255,0.35)" stroke-width="2"/>
+    <circle cx="62" cy="70" r="7" fill="#A3D628" opacity="0.85"/>
+    <circle cx="170" cy="70" r="16" fill="#0D0F12" stroke="rgba(255,255,255,0.35)" stroke-width="2"/>
+    <circle cx="170" cy="70" r="7" fill="#A3D628" opacity="0.85"/>
+    <!-- Roof RF beacon -->
+    <circle cx="136" cy="0" r="4" fill="#A3D628"/>
+    <text x="112" y="52" text-anchor="middle" fill="rgba(255,255,255,0.72)" font-family="monospace" font-size="10" font-weight="600">TX NODE 01</text>
+  </g>
+
+  <!-- Right Vehicle (Following) -->
+  <g transform="translate(492, 166)">
+    <ellipse cx="110" cy="80" rx="108" ry="8" fill="#000" opacity="0.45"/>
+    <path d="M16 62 L24 38 Q34 28 62 24 L98 4 Q118 0 156 4 L190 24 Q212 30 216 48 L216 64 Q216 70 206 70 L24 70 Q16 70 16 62 Z" fill="url(#carBody)" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+    <path d="M74 26 L102 10 L146 10 L174 26 Z" fill="#0E1114" stroke="rgba(163,214,40,0.45)" stroke-width="1"/>
+    <rect x="18" y="42" width="10" height="7" rx="3" fill="#A3D628"/>
+    <rect x="208" y="42" width="8" height="7" rx="2" fill="#EF4444" opacity="0.85"/>
+    <circle cx="62" cy="70" r="16" fill="#0D0F12" stroke="rgba(255,255,255,0.35)" stroke-width="2"/>
+    <circle cx="62" cy="70" r="7" fill="#A3D628" opacity="0.85"/>
+    <circle cx="170" cy="70" r="16" fill="#0D0F12" stroke="rgba(255,255,255,0.35)" stroke-width="2"/>
+    <circle cx="170" cy="70" r="7" fill="#A3D628" opacity="0.85"/>
+    <circle cx="96" cy="0" r="4" fill="#A3D628"/>
+    <text x="112" y="52" text-anchor="middle" fill="rgba(255,255,255,0.72)" font-family="monospace" font-size="10" font-weight="600">RX NODE 02</text>
+  </g>
+
+  <!-- Vertical telemetry trace to Black-Box Logger -->
+  <path d="M200 246 L200 302 L264 302" fill="none" stroke="#A3D628" stroke-width="1.5" stroke-dasharray="5 5" opacity="0.7"/>
+  <path d="M600 246 L600 302 L536 302" fill="none" stroke="#A3D628" stroke-width="1.5" stroke-dasharray="5 5" opacity="0.7"/>
+
+  <!-- Embedded Vehicle Black-Box Telemetry Module -->
+  <g transform="translate(220, 294)">
+    <rect width="360" height="114" rx="14" fill="#1D2025" stroke="#A3D628" stroke-width="1.5"/>
+    <rect x="14" y="14" width="332" height="28" rx="6" fill="#141517"/>
+    <circle cx="28" cy="28" r="4" fill="#A3D628"/>
+    <text x="40" y="32" fill="#FFFFFF" font-family="sans-serif" font-size="12" font-weight="700">EMBEDDED VEHICLE BLACK BOX</text>
+    <text x="334" y="32" text-anchor="end" fill="#A3D628" font-family="monospace" font-size="10" font-weight="700">LOG ACTIVE</text>
+
+    <!-- 3 Telemetry Metric Pills -->
+    <g transform="translate(14, 54)">
+      <rect width="102" height="46" rx="8" fill="#141517" stroke="rgba(255,255,255,0.12)"/>
+      <text x="12" y="19" fill="rgba(255,255,255,0.5)" font-family="monospace" font-size="9">IMPACT / IMU</text>
+      <text x="12" y="36" fill="#A3D628" font-family="monospace" font-size="13" font-weight="700">3-AXIS</text>
+    </g>
+    <g transform="translate(129, 54)">
+      <rect width="102" height="46" rx="8" fill="#141517" stroke="rgba(255,255,255,0.12)"/>
+      <text x="12" y="19" fill="rgba(255,255,255,0.5)" font-family="monospace" font-size="9">HAZARD LINK</text>
+      <text x="12" y="36" fill="#FFFFFF" font-family="monospace" font-size="13" font-weight="700">REAL-TIME</text>
+    </g>
+    <g transform="translate(244, 54)">
+      <rect width="102" height="46" rx="8" fill="#141517" stroke="rgba(255,255,255,0.12)"/>
+      <text x="12" y="19" fill="rgba(255,255,255,0.5)" font-family="monospace" font-size="9">STORAGE</text>
+      <text x="12" y="36" fill="#FFFFFF" font-family="monospace" font-size="13" font-weight="700">EVENT LOG</text>
+    </g>
+  </g>
+</svg>
